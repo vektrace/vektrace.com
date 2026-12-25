@@ -14,7 +14,7 @@ layout: ../layouts/AboutLayout.astro
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)
 ![Matrix](https://img.shields.io/badge/matrix-%23000000.svg?&logo=matrix&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Neovim](https://img.shields.io/badge/Neovim-%2357A143.svg?logo=neovim&logoColor=white)
+![Helix](https://img.shields.io/badge/Helix-%23281733.svg?logo=helix&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?logo=git&logoColor=white)
 
 ## Projects & Contributions
